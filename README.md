@@ -31,49 +31,23 @@ Teensy 4.1-based embedded control architecture.
 
 **Hardware Components**
 
-Component
-
-Specification
-
-Microcontroller
-
 Teensy 4.1
-
-Motor Driver
 
 TB6612FNG
 
-IR Sensors
-
 4 × TCRT5000
-
-Distance Sensor
 
 VL53L0X ToF
 
-Motors
-
 N20 DC Motors
-
-Motion Sensor
 
 6-axis Gyroscope
 
-Motor Feedback
-
-Wheel Encoders
-
-Battery
-
 2S LiPo
 
-Wheel Diameter
+Wheel Diameter - 40 mm
 
-40 mm
-
-Robot Base
-
-150 × 90 mm
+Robot Base - 150 × 90 mm
 
 **Working Principle**
 
